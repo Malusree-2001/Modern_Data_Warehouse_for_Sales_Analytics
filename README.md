@@ -1,2 +1,0 @@
-# Modern_Data_Warehouse_for_Sales_Analytics
-Course Project
